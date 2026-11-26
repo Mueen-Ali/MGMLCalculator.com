@@ -255,6 +255,42 @@ export function renderBlogPage() {
 
         <!-- Published Articles Grid -->
         <div class="blog-articles-grid" id="blog-articles-grid">
+          <!-- Card: How to Understand Medicine Strengths: mg/mL, mg/5 mL, and More -->
+          <article class="blog-card">
+            <a href="/blog/how-to-understand-medicine-strengths/" class="blog-card-img-link" data-link aria-label="Read How to Understand Medicine Strengths: mg/mL, mg/5 mL, and More">
+              <div class="blog-card-img-wrap">
+                <img
+                  src="/images/blog/how-to-understand-medicine-strengths.png"
+                  alt="How to Understand Medicine Strengths: mg/mL, mg/5 mL, and More"
+                  class="blog-card-img"
+                  width="600"
+                  height="338"
+                  loading="lazy"
+                />
+              </div>
+            </a>
+            <div class="blog-card-body">
+              <div class="blog-card-meta">
+                <span class="blog-card-category">Articles</span>
+              </div>
+              <h3 class="blog-card-title">
+                <a href="/blog/how-to-understand-medicine-strengths/" data-link>How to Understand Medicine Strengths: mg/mL, mg/5 mL, and More</a>
+              </h3>
+              <p class="blog-card-excerpt">
+                Learn how to read medicine strength labels like mg/mL, mg/5 mL, percentages (% w/v), ratios, mcg, and IU, with worked examples and safety checks.
+              </p>
+              <div class="blog-card-footer">
+                <a href="/blog/how-to-understand-medicine-strengths/" class="blog-card-read-link" data-link>
+                  <span>Read Full Article</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
           <!-- Card: How to Calculate mg per kg: Understanding Weight-Based Measurements -->
           <article class="blog-card">
             <a href="/blog/how-to-calculate-mg-per-kg/" class="blog-card-img-link" data-link aria-label="Read How to Calculate mg per kg: Understanding Weight-Based Measurements">

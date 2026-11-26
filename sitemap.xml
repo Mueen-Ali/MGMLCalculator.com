@@ -71,6 +71,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mgmlcalculator.com/blog/how-to-understand-medicine-strengths/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mgmlcalculator.com/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>

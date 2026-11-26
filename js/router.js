@@ -24,6 +24,7 @@ import { renderHowToCalculateMgMlConcentrationPage } from './pages/articles/HowT
 import { renderHowToConvertMgToMlUsingConcentrationPage } from './pages/articles/HowToConvertMgToMlUsingConcentration.js';
 import { renderHowToCalculateLiquidMedicationConcentrationPage } from './pages/articles/HowToCalculateLiquidMedicationConcentration.js';
 import { renderHowToCalculateMgPerKgPage } from './pages/articles/HowToCalculateMgPerKg.js';
+import { renderHowToUnderstandMedicineStrengthsPage } from './pages/articles/HowToUnderstandMedicineStrengths.js';
 import { renderPrivacyPage } from './pages/Privacy.js';
 import { renderTermsPage } from './pages/Terms.js';
 import { renderContactPage } from './pages/Contact.js';
@@ -1065,6 +1066,58 @@ export const ROUTES = {
         'mainEntityOfPage': {
           '@type': 'WebPage',
           '@id': 'https://mgmlcalculator.com/blog/how-to-calculate-mg-per-kg/'
+        }
+      }
+    ]
+  },
+  '/blog/how-to-understand-medicine-strengths/': {
+    title: 'How to Understand Medicine Strengths: mg/mL, mg/5 mL, and More | MGMLCalculator',
+    description: 'Learn how to read medicine strength labels like mg/mL, mg/5 mL, percentages (% w/v), ratios, mcg, and IU, with worked examples and safety checks.',
+    render: renderHowToUnderstandMedicineStrengthsPage,
+    schema: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+          {
+            '@type': 'ListItem',
+            'position': 1,
+            'name': 'Home',
+            'item': 'https://mgmlcalculator.com/'
+          },
+          {
+            '@type': 'ListItem',
+            'position': 2,
+            'name': 'Blog',
+            'item': 'https://mgmlcalculator.com/blog/'
+          },
+          {
+            '@type': 'ListItem',
+            'position': 3,
+            'name': 'How to Understand Medicine Strengths',
+            'item': 'https://mgmlcalculator.com/blog/how-to-understand-medicine-strengths/'
+          }
+        ]
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        'headline': 'How to Understand Medicine Strengths: mg/mL, mg/5 mL, and More',
+        'description': 'Learn how to read medicine strength labels like mg/mL, mg/5 mL, percentages (% w/v), ratios, mcg, and IU, with worked examples and safety checks.',
+        'url': 'https://mgmlcalculator.com/blog/how-to-understand-medicine-strengths/',
+        'image': 'https://mgmlcalculator.com/images/blog/how-to-understand-medicine-strengths.png',
+        'publisher': {
+          '@type': 'Organization',
+          'name': 'MGMLCalculator.com',
+          'url': 'https://mgmlcalculator.com',
+          'logo': {
+            '@type': 'ImageObject',
+            'url': 'https://mgmlcalculator.com/logo.png'
+          }
+        },
+        'mainEntityOfPage': {
+          '@type': 'WebPage',
+          '@id': 'https://mgmlcalculator.com/blog/how-to-understand-medicine-strengths/'
         }
       }
     ]
