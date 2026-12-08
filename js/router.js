@@ -25,6 +25,7 @@ import { renderHowToConvertMgToMlUsingConcentrationPage } from './pages/articles
 import { renderHowToCalculateLiquidMedicationConcentrationPage } from './pages/articles/HowToCalculateLiquidMedicationConcentration.js';
 import { renderHowToCalculateMgPerKgPage } from './pages/articles/HowToCalculateMgPerKg.js';
 import { renderHowToUnderstandMedicineStrengthsPage } from './pages/articles/HowToUnderstandMedicineStrengths.js';
+import { renderHowToCalculateDilutionFactorPage } from './pages/articles/HowToCalculateDilutionFactor.js';
 import { renderPrivacyPage } from './pages/Privacy.js';
 import { renderTermsPage } from './pages/Terms.js';
 import { renderContactPage } from './pages/Contact.js';
@@ -1118,6 +1119,58 @@ export const ROUTES = {
         'mainEntityOfPage': {
           '@type': 'WebPage',
           '@id': 'https://mgmlcalculator.com/blog/how-to-understand-medicine-strengths/'
+        }
+      }
+    ]
+  },
+  '/blog/how-to-calculate-dilution-factor/': {
+    title: 'How to Calculate Dilution Factor: Formula, Examples, and Common Mistakes | MGMLCalculator',
+    description: 'Learn how to calculate dilution factor using volume or concentration formulas. Understand dilution ratios, serial dilutions, microliter conversions, and common mistakes.',
+    render: renderHowToCalculateDilutionFactorPage,
+    schema: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+          {
+            '@type': 'ListItem',
+            'position': 1,
+            'name': 'Home',
+            'item': 'https://mgmlcalculator.com/'
+          },
+          {
+            '@type': 'ListItem',
+            'position': 2,
+            'name': 'Blog',
+            'item': 'https://mgmlcalculator.com/blog/'
+          },
+          {
+            '@type': 'ListItem',
+            'position': 3,
+            'name': 'How to Calculate Dilution Factor',
+            'item': 'https://mgmlcalculator.com/blog/how-to-calculate-dilution-factor/'
+          }
+        ]
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        'headline': 'How to Calculate Dilution Factor: Formula, Examples, and Common Mistakes',
+        'description': 'Learn how to calculate dilution factor using volume or concentration formulas. Understand dilution ratios, serial dilutions, microliter conversions, and common mistakes.',
+        'url': 'https://mgmlcalculator.com/blog/how-to-calculate-dilution-factor/',
+        'image': 'https://mgmlcalculator.com/images/blog/how-to-calculate-dilution-factor.jpg',
+        'publisher': {
+          '@type': 'Organization',
+          'name': 'MGMLCalculator.com',
+          'url': 'https://mgmlcalculator.com',
+          'logo': {
+            '@type': 'ImageObject',
+            'url': 'https://mgmlcalculator.com/logo.png'
+          }
+        },
+        'mainEntityOfPage': {
+          '@type': 'WebPage',
+          '@id': 'https://mgmlcalculator.com/blog/how-to-calculate-dilution-factor/'
         }
       }
     ]

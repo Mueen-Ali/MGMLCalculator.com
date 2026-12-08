@@ -39,6 +39,7 @@ export default defineConfig({
         howToCalculateLiquidMedicationConcentration: resolve(__dirname, 'blog/how-to-calculate-liquid-medication-concentration-in-mg-ml/index.html'),
         howToCalculateMgPerKg: resolve(__dirname, 'blog/how-to-calculate-mg-per-kg/index.html'),
         howToUnderstandMedicineStrengths: resolve(__dirname, 'blog/how-to-understand-medicine-strengths/index.html'),
+        howToCalculateDilutionFactor: resolve(__dirname, 'blog/how-to-calculate-dilution-factor/index.html'),
         about: resolve(__dirname, 'about/index.html'),
         privacyPolicy: resolve(__dirname, 'privacy-policy/index.html'),
         terms: resolve(__dirname, 'terms/index.html'),
